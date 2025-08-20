@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Inisial dalam lingkaran -->
+  <circle cx="30" cy="30" r="26" fill="#007ACC"></circle>
+  <text x="30" y="36" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" fill="#ffffff" font-weight="bold">
+    KN
+  </text>
+
+  <!-- Nama dan subjudul -->
+  <text x="70" y="28" font-size="16" font-family="Segoe UI, sans-serif" fill="#003554" font-weight="bold">
+    KHAFID NASRULLAH
+  </text>
+  <text x="70" y="45" font-size="11" font-family="Segoe UI, sans-serif" fill="#007ACC">
+    Practical Office Advance
+  </text>
+</svg>
